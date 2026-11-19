@@ -31,7 +31,7 @@ const Navbar = () => {
           <Link to="/" className="flex items-center space-x-2 sm:space-x-3 mr-4 lg:mr-8 shrink-0" onClick={closeMenu}>
             <img 
               src={logo} 
-              alt="ICCETSE 2026 Logo" 
+              alt="ICCETSE 2027 Logo" 
               className="h-12 w-auto sm:h-16 object-contain max-w-[120px] sm:max-w-[150px]" 
             />
             <span className="font-semibold text-sm sm:text-base text-primary">ICCETSE</span>

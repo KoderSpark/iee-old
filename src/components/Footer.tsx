@@ -9,19 +9,19 @@ const Footer = () => {
           <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-3 sm:gap-4 max-w-7xl mx-auto">
             <div className="p-4 sm:p-5 flex flex-col items-center justify-center bg-[#eef2f5] border border-slate-300 rounded-lg hover:scale-105 transition-transform duration-300 shadow-sm w-full overflow-hidden">
               <p className="text-black font-medium text-base sm:text-lg mb-2 text-center">Last date of submission</p>
-              <p className="text-[#0f2d5e] font-bold text-lg sm:text-xl tracking-tight text-center whitespace-nowrap">20th October 2026</p>
+              <p className="text-[#0f2d5e] font-bold text-lg sm:text-xl tracking-tight text-center whitespace-nowrap">10th January 2027</p>
             </div>
             <div className="p-4 sm:p-5 flex flex-col items-center justify-center bg-[#eef2f5] border border-slate-300 rounded-lg hover:scale-105 transition-transform duration-300 shadow-sm w-full overflow-hidden">
               <p className="text-black font-medium text-base sm:text-lg mb-2 text-center">Author Notification:</p>
-              <p className="text-[#0f2d5e] font-bold text-lg sm:text-xl tracking-tight text-center whitespace-nowrap">1st November 2026</p>
+              <p className="text-[#0f2d5e] font-bold text-lg sm:text-xl tracking-tight text-center whitespace-nowrap">20th January 2027</p>
             </div>
             <div className="p-4 sm:p-5 flex flex-col items-center justify-center bg-[#eef2f5] border border-slate-300 rounded-lg hover:scale-105 transition-transform duration-300 shadow-sm w-full overflow-hidden">
               <p className="text-black font-medium text-base sm:text-lg mb-2 text-center">Camera ready paper:</p>
-              <p className="text-[#0f2d5e] font-bold text-lg sm:text-xl tracking-tight text-center whitespace-nowrap">8th November 2026</p>
+              <p className="text-[#0f2d5e] font-bold text-lg sm:text-xl tracking-tight text-center whitespace-nowrap">30th January 2027</p>
             </div>
             <div className="p-4 sm:p-5 flex flex-col items-center justify-center bg-[#eef2f5] border border-slate-300 rounded-lg hover:scale-105 transition-transform duration-300 shadow-sm w-full overflow-hidden">
               <p className="text-black font-medium text-base sm:text-lg mb-2 text-center">Conference Date:</p>
-              <p className="text-[#0f2d5e] font-bold text-lg sm:text-xl tracking-tight text-center whitespace-nowrap">14th - 15th Nov 2026</p>
+              <p className="text-[#0f2d5e] font-bold text-lg sm:text-xl tracking-tight text-center whitespace-nowrap">12th - 13th Feb 2027</p>
             </div>
           </div>
         </div>
@@ -34,7 +34,7 @@ const Footer = () => {
         </div>
 
         <div className="text-center text-sm sm:text-base text-muted-foreground px-4">
-          <p className="leading-relaxed">Copyright © ICCETSE 2026, EEE, Annamacharya University. All rights reserved.</p>
+          <p className="leading-relaxed">Copyright © ICCETSE 2027, EEE, Annamacharya University. All rights reserved.</p>
         </div>
       </div>
     </footer>

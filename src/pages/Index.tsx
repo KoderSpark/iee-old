@@ -41,14 +41,14 @@ const Index = () => {
               </span>
               <span className="block">for Sustainable Energy</span>
               <span className="block text-xl sm:text-2xl md:text-3xl lg:text-4xl mt-2 bg-gradient-to-r from-yellow-200 via-white to-yellow-200 bg-clip-text text-transparent animate-pulse">
-                (ICCETSE 2026)
+                (ICCETSE 2027)
               </span>
             </h1>
             <p
               className="text-lg sm:text-xl font-medium mb-2 sm:mb-3 animate-slide-up"
               style={{ animationDelay: "0.5s" }}
             >
-              November 14th & 15th 2026 (Hybrid Mode)
+              February 12th & 13th 2027 (Hybrid Mode)
             </p>
             <div
               className="text-base sm:text-lg font-bold mb-4 sm:mb-5 opacity-90 animate-slide-up max-w-4xl flex flex-col items-center gap-0.5 sm:gap-1"
@@ -80,10 +80,10 @@ const Index = () => {
           <ContentBox className="animate-fade-in">
             <div className="text-foreground leading-relaxed animate-slide-up text-justify hyphens-auto">
               <h3 className="text-3xl sm:text-4xl font-bold text-primary mb-3">
-                About the ICCETSE - 2026
+                About the ICCETSE - 2027
               </h3>
               <h4 className="text-xl sm:text-2xl font-bold text-foreground/90 mb-6 sm:mb-8">
-                International Conference on Computational and Emerging Technologies for Sustainable Energy (ICCETSE 2026)
+                International Conference on Computational and Emerging Technologies for Sustainable Energy (ICCETSE 2027)
               </h4>
               <div className="space-y-4 sm:space-y-6 text-xl sm:text-2xl">
                 <p>
@@ -99,7 +99,7 @@ const Index = () => {
                 </p>
                 <p>
                   The International Conference on Computational and Emerging
-                  Technologies for Sustainable Energy (ICCETSE – 2026) is envisioned
+                  Technologies for Sustainable Energy (ICCETSE – 2027) is envisioned
                   as a dynamic forum for technical exchange and research
                   discussions centered on innovations in engineering and
                   technology within the broad domains of Smart Grids, Renewable
@@ -108,7 +108,7 @@ const Index = () => {
                 <p>
                   The conference aims to bring together researchers,
                   academicians, scientists, practitioners, and students to share
-                  and showcase their recent research outcomes. ICCETSE – 2026
+                  and showcase their recent research outcomes. ICCETSE – 2027
                   aspires to provide an engaging and insightful platform for
                   interaction between experts from academia and industry, and
                   young researchers working in diverse areas such as Smart Grids,
@@ -128,9 +128,10 @@ const Index = () => {
               </h2>
               <div className="flex items-center justify-between flex-wrap gap-6">
                 <div className="animate-slide-up">
-                  <p className="text-foreground text-xl sm:text-2xl hover:text-primary transition-colors duration-300 leading-relaxed text-justify hyphens-auto">
-                    All accepted and presented papers are planned to be published in the{" "}
-                    <strong>Atlantis Press</strong> proceedings, subject to approval.
+                  <p className="text-orange-600 font-semibold text-xl sm:text-2xl leading-relaxed text-justify hyphens-auto">
+                    It is planned to publish the peer reviewed and selected papers of conference as proceedings with Springer in their prestigious{" "}
+                    <strong className="text-black">“Lecture Notes in Electrical Engineering”</strong> series. For detailed instructions for author and editors of conference proceedings, kindly visit the following link:{" "}
+                    <a href="https://www.springer.com/us/authors-editors/conference-proceedings" target="_blank" rel="noreferrer" className="underline break-all">https://www.springer.com/us/authors-editors/conference-proceedings</a>. Select papers from the conference will be published by Springer as a proceedings book volume. Springer will conduct quality checks on the accepted papers and only papers that pass these checks will be published. Springer Nature does not charge any money for publication of Non-Open Access content. Abstracts/extended abstracts and short papers (less than 4 pages) are not considered for publication.
                   </p>
                 </div>
               </div>

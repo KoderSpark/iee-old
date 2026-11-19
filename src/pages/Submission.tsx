@@ -136,7 +136,7 @@ const Submission = () => {
                     <Card className="bg-white dark:bg-surface hover:shadow-sm transition-all duration-200">
                       <CardContent className="p-6">
                         <p className="text-foreground text-lg sm:text-xl leading-relaxed text-justify">
-                          The authors will need to register their email with CMT to submit paper to ICCETSE-2026. Here is a link how to create a CMT account: <a href="https://cmt3.research.microsoft.com/docs/help/general/account-creation.html" target="_blank" rel="noreferrer" className="text-primary hover:underline break-all">https://cmt3.research.microsoft.com/docs/help/general/account-creation.html</a>
+                          The authors will need to register their email with CMT to submit paper to ICCETSE-2027. Here is a link how to create a CMT account: <a href="https://cmt3.research.microsoft.com/docs/help/general/account-creation.html" target="_blank" rel="noreferrer" className="text-primary hover:underline break-all">https://cmt3.research.microsoft.com/docs/help/general/account-creation.html</a>
                         </p>
                       </CardContent>
                     </Card>
