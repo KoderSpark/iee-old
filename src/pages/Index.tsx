@@ -59,7 +59,7 @@ const Index = () => {
             <p className="text-xs sm:text-base font-bold uppercase tracking-[0.25em] text-amber-300 mb-2 sm:mb-3 short:mb-1.5">
               International Conference on
             </p>
-            <h1 className="[&>span]:[text-wrap:balance] text-[1.7rem] sm:text-4xl md:text-[2.75rem] lg:text-5xl xl:text-[3.25rem] short:md:text-[2.4rem] font-extrabold leading-tight short:leading-snug mb-3 sm:mb-5 short:mb-2.5 [text-shadow:none] [filter:drop-shadow(0_2px_8px_rgba(0,0,0,0.7))]">
+            <h1 className="[&>span]:[text-wrap:balance] text-[2rem] sm:text-5xl lg:text-6xl xl:text-[4rem] short:md:text-[3.25rem] font-extrabold leading-[1.12] mb-3 sm:mb-5 short:mb-2.5 [text-shadow:none] [filter:drop-shadow(0_2px_8px_rgba(0,0,0,0.7))]">
               <span className="block pb-1 bg-gradient-to-r from-sky-300 via-cyan-200 to-sky-300 bg-clip-text text-transparent">
                 Computational and Emerging
               </span>
@@ -72,7 +72,7 @@ const Index = () => {
                   Sustainable Energy
                 </span>
               </span>
-              <span className="block mt-1 sm:mt-2 text-2xl sm:text-3xl md:text-4xl bg-gradient-to-r from-amber-300 via-orange-400 to-amber-300 bg-clip-text text-transparent">
+              <span className="block mt-1 sm:mt-2 text-[1.6rem] sm:text-4xl lg:text-[2.75rem] short:md:text-4xl bg-gradient-to-r from-amber-300 via-orange-400 to-amber-300 bg-clip-text text-transparent">
                 (ICCETSE 2027)
               </span>
             </h1>
