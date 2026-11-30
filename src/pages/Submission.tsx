@@ -94,7 +94,7 @@ const Submission = () => {
               <Card className="border-0 shadow-none">
                 <CardContent className="space-y-4 pt-6">
                   <p className="text-foreground text-lg sm:text-xl lg:text-2xl text-center font-medium">
-                    We recommend authors to use Atlantis Press template.
+                    We recommend authors to use below Template: Springer LNEE
                   </p>
 
                   <div className="grid grid-cols-1 sm:grid-cols-2 gap-4 max-w-2xl mx-auto mt-6">
@@ -103,14 +103,14 @@ const Submission = () => {
                       className="w-full justify-between group bg-primary hover:bg-primary/90 text-base sm:text-lg h-14"
                       onClick={() => {
                         const link = document.createElement("a");
-                        link.href = "/Atlantis-Press-TEMPLATE.docx"; 
-                        link.download = "Atlantis-Press-TEMPLATE.docx";
+                        link.href = "/Springer-LNEE-TEMPLATE.docx";
+                        link.download = "Springer-LNEE-TEMPLATE.docx";
                         document.body.appendChild(link);
                         link.click();
                         document.body.removeChild(link);
                       }}
                     >
-                      Template: Atlantis Press
+                      Template: Springer LNEE
                       <Download className="w-4 h-4 group-hover:translate-y-1 transition-transform" />
                     </Button>
 
