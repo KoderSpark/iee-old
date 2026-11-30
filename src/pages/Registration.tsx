@@ -42,14 +42,14 @@ const Registration = () => {
                       <tr className="hover:bg-muted/50 transition-colors">
                         <td className="border border-border p-3 sm:p-4 lg:p-6 font-medium text-lg sm:text-xl">1</td>
                         <td className="border border-border p-3 sm:p-4 lg:p-6 text-left font-medium text-lg sm:text-xl">Students / Research Scholars</td>
-                        <td className="border border-border p-3 sm:p-4 lg:p-6 text-lg sm:text-xl">*9000 INR + 18% GST</td>
-                        <td className="border border-border p-3 sm:p-4 lg:p-6 text-lg sm:text-xl">115 USD</td>
+                        <td className="border border-border p-3 sm:p-4 lg:p-6 text-lg sm:text-xl">*9500 INR + 18% GST</td>
+                        <td className="border border-border p-3 sm:p-4 lg:p-6 text-lg sm:text-xl">122 USD</td>
                       </tr>
                       <tr className="hover:bg-muted/50 transition-colors">
                         <td className="border border-border p-3 sm:p-4 lg:p-6 font-medium text-lg sm:text-xl">2</td>
                         <td className="border border-border p-3 sm:p-4 lg:p-6 text-left font-medium text-lg sm:text-xl">Academic Faculty Member / Industry Experts</td>
-                        <td className="border border-border p-3 sm:p-4 lg:p-6 text-lg sm:text-xl">*9500 INR + 18% GST</td>
-                        <td className="border border-border p-3 sm:p-4 lg:p-6 text-lg sm:text-xl">120 USD</td>
+                        <td className="border border-border p-3 sm:p-4 lg:p-6 text-lg sm:text-xl">*10000 INR + 18% GST</td>
+                        <td className="border border-border p-3 sm:p-4 lg:p-6 text-lg sm:text-xl">128 USD</td>
                       </tr>
                     </tbody>
                   </table>
@@ -61,7 +61,7 @@ const Registration = () => {
                 
                 <div className="mt-6 sm:mt-8 p-4 sm:p-6 bg-yellow-50 dark:bg-yellow-950/20 rounded-lg border border-yellow-200 dark:border-yellow-800">
                   <p className="text-foreground text-lg sm:text-xl leading-relaxed text-justify">
-                    <strong>Important Note:</strong> All accepted and presented papers are planned to be published in the Atlantis Press proceedings, subject to approval. Payment link will be provided to the corresponding Author once the paper is accepted.
+                    <strong>Important Note:</strong> Payment link will be provided to the corresponding Author once the paper is accepted.
                   </p>
                 </div>
               </CardContent>
