@@ -5,6 +5,7 @@ import PageBanner from "@/components/PageBanner";
 import { Button } from "@/components/ui/button";
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
 import { CheckCircle, FileText, Download, ExternalLink } from "lucide-react";
+import springerIcon from "@/assets/springer_icon.svg";
 
 const Submission = () => {
   return (
@@ -94,7 +95,15 @@ const Submission = () => {
               <Card className="border-0 shadow-none">
                 <CardContent className="space-y-4 pt-6">
                   <p className="text-foreground text-lg sm:text-xl lg:text-2xl text-center font-medium">
-                    We recommend authors to use below Template: Springer LNEE
+                    We recommend authors to use below Template:{" "}
+                    <span className="inline-flex items-center gap-1.5 align-middle whitespace-nowrap">
+                      <img
+                        src={springerIcon}
+                        alt="Springer"
+                        className="h-9 sm:h-10 lg:h-12 w-auto inline-block"
+                      />
+                      Springer LNEE
+                    </span>
                   </p>
 
                   <div className="grid grid-cols-1 sm:grid-cols-2 gap-4 max-w-2xl mx-auto mt-6">

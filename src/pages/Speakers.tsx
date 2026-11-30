@@ -5,40 +5,10 @@ import PageBanner from "@/components/PageBanner";
 import { Mail } from "lucide-react";
 
 // Import speaker images
-import speaker1 from "@/assets/speaker1.png";
-import speaker2 from "@/assets/speaker2.png";
 import speaker3 from "@/assets/speaker3.jpeg";
-import speaker4 from "@/assets/speaker4.jpeg";
 
 const Speakers = () => {
   const speakers = [
-    {
-      name: "Dr. Tor-Morten Grønli",
-      title: "Professor, Department of Technology",
-      affiliation: "Kristiania University College, Norway",
-      email: "Tor-Morten.Gronli@kristiania.no",
-      talkTitle: "Scalable Intelligent Software Systems for Digital Innovation and Transformation",
-      bio: "Dr. Tor-Morten Grønli is a Professor in the Department of Technology at Kristiania University College, Norway. He is a distinguished academician with expertise in software engineering and intelligent systems. His research focuses on artificial intelligence, mobile computing, and Internet of Things (IoT). He has contributed significantly to the development of smart and scalable software applications. Dr. Grønli has published numerous research papers in reputed international journals and conferences. His work emphasizes applied machine learning and emerging digital technologies. He actively supervises undergraduate, postgraduate, doctoral research scholars, His research supports advancements in digital transformation and smart computing systems He served as keynote speaker and technical committee member in global conferences involved in international collaborative research and innovation projects.",
-      image: speaker1,
-    },
-    {
-      name: "Dr. Ton Duc Do",
-      title: "Professor, Department of Robotics and Mechatronics",
-      affiliation: "School of Engineering and Digital Sciences, Nazarbayev University, Kazakhstan",
-      email: "doduc.ton@nu.edu.kz",
-      talkTitle: "Advanced Mechatronics and Control Systems for Sustainable Engineering Solutions",
-      bio: "Dr. Ton Duc Do is a highly accomplished academic and researcher in electrical engineering, control systems, renewable energy conversion, robotics, and advanced mechatronic systems. He currently serves as Full Professor in the Department of Robotics and Mechatronics, School of Engineering and Digital Sciences at Nazarbayev University, Kazakhstan. His work spans control engineering, motor drives, renewable energy systems, and advanced robotics, with over 100 peer-reviewed publications that contribute to international knowledge in power electronics, drives, and control theory. Dr. Do has led and participated in multiple international research projects focusing on magnetic particle imaging systems, fault-tolerant control, high-torque motors for robotics, and energy conversion systems. His research aligns with UN Sustainable Development Goals – clean energy and good health, reflecting both engineering depth and societal impact.",
-      image: speaker2,
-    },
-    {
-      name: "Dr. B. K. Panigrahi",
-      title: "Professor, Department of Electrical Engineering",
-      affiliation: "Indian Institute of Technology Delhi",
-      email: "bkpanigrahi@ee.iitd.ac.in",
-      talkTitle: "AI and ML Applications for Sustainable Energy Systems",
-      bio: "Dr. Bijaya Ketan Panigrahi has been working as a professor in the Department of Electrical Engineering since 2005 and was the founder head of Centre for Automotive Research and Tribology (CART) at the Indian Institute of Technology (IIT), New Delhi, India. He is the Indu Shrivastava & Serla Singh Chair Professor in Artificial Intelligence at IIT Delhi. Prior to joining IIT Delhi, he served as a faculty in Electrical Engineering Department, University College of Engineering, Burla, Sambalpur, Odisha, India from 1992 to 2005. His research focus is the design and develop artificial intelligence-based tools for the detection and classification of power quality events, fault diagnostics of induction motor drives, diagnostics of electric vehicle motors. He has investigated intelligent techniques for the design of maximum power point tracking controllers for the solar photovoltaic system. Professor Panigrahi is also actively involved in the research area of energy management in smart grid, EV charging infrastructures, impact of fast charging on the grid, EV battery technology, Battery Management Systemsetc. He is mentor of many startups working in the area of EV charger design, Battery pack design and IoT devices for EVs. Dr Panigrahi has published more than 750 research articles in various international journals and conference proceedings. He is serving as the editorial board member / associate editor/ special issue guest editor of different international journals published by IEEE, IET, Elsevier, Springer etc. He is also associated with various international conferences in various capacities. He is a fellow of IEEE, Indian National Academy of Engineering (INAE), National Academy of Sciences (NASI), India, and Asia-Pacific Artificial Intelligence Association (AAIA).",
-      image: speaker4,
-    },
     {
       name: "Dr. Nalin Behari Dev Choudhury",
       title: "Professor, Department of Electrical Engineering",

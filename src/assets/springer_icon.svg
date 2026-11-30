@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="8 8 404 490">
+  <g fill="none" stroke="#0e2a5a" stroke-width="17" stroke-linecap="round" stroke-linejoin="round">
+    <!-- ears, forehead, nose, muzzle, mouth -->
+    <path d="M 214 70 L 186 22 L 168 66 L 140 36 L 126 98 L 22 236 L 36 270 L 66 296 L 112 302 L 118 282 L 156 260"/>
+    <!-- mane / back of neck -->
+    <path d="M 214 70 C 280 66 340 104 362 172 C 382 236 378 318 374 382"/>
+    <!-- throat / front of neck -->
+    <path d="M 238 168 C 240 236 214 278 170 306 C 128 334 112 360 108 382"/>
+    <!-- cheek -->
+    <path d="M 156 260 C 186 246 206 226 220 206"/>
+    <!-- base line -->
+    <path d="M 74 384 L 400 384"/>
+  </g>
+  <!-- mane notches -->
+  <g fill="#0e2a5a">
+    <circle cx="248" cy="62" r="11"/><circle cx="292" cy="76" r="11"/><circle cx="330" cy="102" r="11"/>
+    <circle cx="358" cy="140" r="11"/><circle cx="376" cy="184" r="11"/><circle cx="384" cy="232" r="11"/>
+    <circle cx="386" cy="280" r="11"/><circle cx="384" cy="328" r="11"/>
+  </g>
+  <!-- eye & nostril -->
+  <path d="M 104 150 L 136 138" stroke="#0e2a5a" stroke-width="15" stroke-linecap="round"/>
+  <ellipse cx="50" cy="244" rx="10" ry="14" fill="#0e2a5a"/>
+  <!-- orange bar -->
+  <rect x="74" y="448" width="326" height="42" fill="#f26b1d"/>
+</svg>
