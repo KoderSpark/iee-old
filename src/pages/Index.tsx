@@ -59,7 +59,7 @@ const Index = () => {
             <p className="text-xs sm:text-base font-bold uppercase tracking-[0.25em] text-amber-300 mb-2 sm:mb-3 short:mb-1.5">
               International Conference on
             </p>
-            <h1 className="text-[1.7rem] sm:text-4xl md:text-[2.75rem] lg:text-5xl xl:text-[3.25rem] short:md:text-[2.4rem] font-extrabold leading-tight short:leading-snug mb-3 sm:mb-5 short:mb-2.5 [text-shadow:none] [filter:drop-shadow(0_2px_8px_rgba(0,0,0,0.7))]">
+            <h1 className="[&>span]:[text-wrap:balance] text-[1.7rem] sm:text-4xl md:text-[2.75rem] lg:text-5xl xl:text-[3.25rem] short:md:text-[2.4rem] font-extrabold leading-tight short:leading-snug mb-3 sm:mb-5 short:mb-2.5 [text-shadow:none] [filter:drop-shadow(0_2px_8px_rgba(0,0,0,0.7))]">
               <span className="block pb-1 bg-gradient-to-r from-sky-300 via-cyan-200 to-sky-300 bg-clip-text text-transparent">
                 Computational and Emerging
               </span>
@@ -108,14 +108,14 @@ const Index = () => {
         {/* Main Content */}
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-6 sm:py-12">
           <ContentBox className="animate-fade-in">
-            <div className="text-foreground leading-relaxed animate-slide-up text-justify hyphens-auto">
-              <h3 className="text-3xl sm:text-4xl font-bold text-primary mb-3">
+            <div className="text-foreground leading-relaxed animate-slide-up text-left sm:text-justify sm:hyphens-auto">
+              <h3 className="text-2xl sm:text-4xl font-bold text-primary mb-3 text-left [text-wrap:balance]">
                 About the ICCETSE - 2027
               </h3>
-              <h4 className="text-xl sm:text-2xl font-bold text-foreground/90 mb-6 sm:mb-8">
+              <h4 className="text-lg sm:text-2xl font-bold text-foreground/90 mb-5 sm:mb-8 text-left [text-wrap:balance]">
                 International Conference on Computational and Emerging Technologies for Sustainable Energy (ICCETSE 2027)
               </h4>
-              <div className="space-y-4 sm:space-y-6 text-xl sm:text-2xl">
+              <div className="space-y-4 sm:space-y-6 text-lg sm:text-2xl">
                 <p>
                   The rapid rise of disruptive technologies across various
                   branches of engineering is poised to reshape industries in the
@@ -153,12 +153,12 @@ const Index = () => {
           {/* Conference Proceedings */}
           <div className="mt-8 animate-fade-in">
             <ContentBox className="hover:shadow-xl transition-all duration-500 hover:scale-[1.02]">
-              <h2 className="text-3xl sm:text-4xl font-bold mb-6 pb-2 bg-gradient-to-r from-primary to-blue-600 bg-clip-text text-transparent">
+              <h2 className="text-2xl sm:text-4xl font-bold mb-4 sm:mb-6 pb-2 bg-gradient-to-r from-primary to-blue-600 bg-clip-text text-transparent">
                 Conference Proceedings
               </h2>
               <div className="flex items-center justify-between flex-wrap gap-6">
                 <div className="animate-slide-up">
-                  <p className="text-orange-600 font-semibold text-xl sm:text-2xl leading-relaxed text-justify hyphens-auto">
+                  <p className="text-orange-600 font-semibold text-lg sm:text-2xl leading-relaxed text-left sm:text-justify sm:hyphens-auto">
                     It is planned to publish the peer reviewed and selected papers of conference as proceedings with Springer in their prestigious{" "}
                     <strong className="text-black">“Lecture Notes in Electrical Engineering”</strong> series. For detailed instructions for author and editors of conference proceedings, kindly visit the following link:{" "}
                     <a href="https://www.springer.com/us/authors-editors/conference-proceedings" target="_blank" rel="noreferrer" className="underline break-all">https://www.springer.com/us/authors-editors/conference-proceedings</a>. Selected papers from the conference will be published by Springer as a proceedings book volume. Springer will conduct quality checks on the accepted papers and only papers that pass these checks will be published. Springer Nature does not charge any money for publication of Non-Open Access content. Abstracts/extended abstracts and short papers (less than 4 pages) are not considered for publication.
@@ -192,32 +192,32 @@ const Index = () => {
                     <p className="text-base font-medium text-muted-foreground">UNIVERSITY</p>
                   </div>
                 </div>
-                <div className="text-foreground leading-relaxed space-y-5 text-xl sm:text-2xl text-justify hyphens-auto">
-                  <h3 className="text-3xl sm:text-4xl font-bold text-primary mb-6">
+                <div className="text-foreground leading-relaxed space-y-4 sm:space-y-5 text-lg sm:text-2xl text-left sm:text-justify sm:hyphens-auto">
+                  <h3 className="text-2xl sm:text-4xl font-bold text-primary mb-4 sm:mb-6 text-left [text-wrap:balance]">
                     About the University
                   </h3>
                   <p>
-                    Anna&shy;macharya Institute of Technology and Sciences (AITS),
+                    Annamacharya Institute of Technology and Sciences (AITS),
                     Rajampet, is the first institution established by the
-                    Anna&shy;macharya Educational Trust in 1998, near Tallapaka, the
-                    birthplace of the revered singing saint, Sri Anna&shy;macharya.
+                    Annamacharya Educational Trust in 1998, near Tallapaka, the
+                    birthplace of the revered singing saint, Sri Annamacharya.
                     The institute is approved by AICTE, New Delhi, and
-                    affiliated with Jawa&shy;harlal Nehru Tech&shy;no&shy;logical Uni&shy;versity
-                    Ananta&shy;pur (JNTUA), Anantha&shy;puramu. AITS, known for providing
+                    affiliated with Jawaharlal Nehru Technological University
+                    Anantapur (JNTUA), Ananthapuramu. AITS, known for providing
                     quality technical and management education, has been
                     Autonomous since 2011 and is accredited by NAAC (A+ Grade)
                     and NBA. It is recognized under Sections 2(f) and 12(B) of
                     the UGC Act, 1956.
                   </p>
                   <p>
-                    The institute has been upgraded to Anna&shy;macharya Uni&shy;versity
-                    under the brown&shy;field cate&shy;gory, as per the Andhra Pradesh
-                    Private Uni&shy;versities (Estab&shy;lish&shy;ment and Regu&shy;la&shy;tion) Act,
-                    2016 (Act No. 3 of 2016), and its amend&shy;ment (Act No. 2 of
-                    2024). The Uni&shy;versity estab&shy;lish&shy;ment was offi&shy;cially notified
+                    The institute has been upgraded to Annamacharya University
+                    under the brownfield category, as per the Andhra Pradesh
+                    Private Universities (Establishment and Regulation) Act,
+                    2016 (Act No. 3 of 2016), and its amendment (Act No. 2 of
+                    2024). The University establishment was officially notified
                     via G.O.Ms. No. 13 (13.03.2024) and G.O.Ms. No. 19
-                    (10.07.2024). Further&shy;more, Anna&shy;macharya Uni&shy;versity is
-                    recog&shy;nized by the UGC under Section 2(f) of the UGC Act,
+                    (10.07.2024). Furthermore, Annamacharya University is
+                    recognized by the UGC under Section 2(f) of the UGC Act,
                     1956.
                   </p>
                   <p>
@@ -234,15 +234,15 @@ const Index = () => {
                     focusing on innovation, research, and practical learning.
                     Major disciplines include:
                   </p>
-                  <ul className="list-disc list-inside space-y-1">
+                  <ul className="list-disc list-outside pl-6 space-y-1 text-left">
                     <li>Electrical and Electronics Engineering</li>
                     <li>Civil Engineering</li>
                     <li>Electronics and Communication Engineering</li>
                     <li>Mechanical Engineering</li>
                     <li>
-                      Computer Science and Engi&shy;neer&shy;ing and allied branches
+                      Computer Science and Engineering and allied branches
                       (AIDS, AIML, CSE(AI), CSE(AIML), CSE(DS), CSE(IoT
-                      Cyber&shy;secu&shy;rity with Block&shy;chain Tech&shy;no&shy;logy))
+                      Cybersecurity with Blockchain Technology))
                     </li>
                   </ul>
                   <p>
@@ -282,8 +282,8 @@ const Index = () => {
                     </p> */}
                   </div>
                 </div>
-                <div className="text-foreground leading-relaxed space-y-5 text-xl sm:text-2xl text-justify hyphens-auto">
-                  <h3 className="text-3xl sm:text-4xl font-bold text-primary mb-6">
+                <div className="text-foreground leading-relaxed space-y-4 sm:space-y-5 text-lg sm:text-2xl text-left sm:text-justify sm:hyphens-auto">
+                  <h3 className="text-2xl sm:text-4xl font-bold text-primary mb-4 sm:mb-6 text-left [text-wrap:balance]">
                     About the Department
                   </h3>
                   <p>
