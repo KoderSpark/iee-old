@@ -91,7 +91,7 @@ const Submission = () => {
               </Card>
 
               {/* Template & Submission Links */}
-              <Card className="hover:shadow-lg transition-all duration-300">
+              <Card className="border-0 shadow-none">
                 <CardContent className="space-y-4 pt-6">
                   <p className="text-foreground text-lg sm:text-xl lg:text-2xl text-center font-medium">
                     We recommend authors to use Atlantis Press template.
@@ -125,7 +125,7 @@ const Submission = () => {
                   </div>
 
                   <div className="mt-8 space-y-6">
-                    <Card className="bg-white dark:bg-surface hover:shadow-sm transition-all duration-200">
+                    <Card className="bg-white dark:bg-surface border-0 shadow-none">
                       <CardContent className="p-6">
                         <p className="text-foreground text-lg sm:text-xl leading-relaxed text-justify">
                           The Microsoft CMT service was used for managing the peer-reviewing process for this conference. This service was provided for free by Microsoft and they bore all expenses, including costs for Azure cloud services as well as for software development and support.
@@ -133,7 +133,7 @@ const Submission = () => {
                       </CardContent>
                     </Card>
 
-                    <Card className="bg-white dark:bg-surface hover:shadow-sm transition-all duration-200">
+                    <Card className="bg-white dark:bg-surface border-0 shadow-none">
                       <CardContent className="p-6">
                         <p className="text-foreground text-lg sm:text-xl leading-relaxed text-justify">
                           The authors will need to register their email with CMT to submit paper to ICCETSE-2027. Here is a link how to create a CMT account: <a href="https://cmt3.research.microsoft.com/docs/help/general/account-creation.html" target="_blank" rel="noreferrer" className="text-primary hover:underline break-all">https://cmt3.research.microsoft.com/docs/help/general/account-creation.html</a>
