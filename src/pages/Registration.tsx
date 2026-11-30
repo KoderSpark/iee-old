@@ -42,14 +42,14 @@ const Registration = () => {
                       <tr className="hover:bg-muted/50 transition-colors">
                         <td className="border border-border p-3 sm:p-4 lg:p-6 font-medium text-lg sm:text-xl">1</td>
                         <td className="border border-border p-3 sm:p-4 lg:p-6 text-left font-medium text-lg sm:text-xl">Students / Research Scholars</td>
-                        <td className="border border-border p-3 sm:p-4 lg:p-6 text-lg sm:text-xl">*9500 INR + 18% GST</td>
-                        <td className="border border-border p-3 sm:p-4 lg:p-6 text-lg sm:text-xl">122 USD</td>
+                        <td className="border border-border p-3 sm:p-4 lg:p-6 text-lg sm:text-xl whitespace-nowrap">*9500 INR + 18% GST</td>
+                        <td className="border border-border p-3 sm:p-4 lg:p-6 text-lg sm:text-xl whitespace-nowrap">122 USD</td>
                       </tr>
                       <tr className="hover:bg-muted/50 transition-colors">
                         <td className="border border-border p-3 sm:p-4 lg:p-6 font-medium text-lg sm:text-xl">2</td>
                         <td className="border border-border p-3 sm:p-4 lg:p-6 text-left font-medium text-lg sm:text-xl">Academic Faculty Member / Industry Experts</td>
-                        <td className="border border-border p-3 sm:p-4 lg:p-6 text-lg sm:text-xl">*10000 INR + 18% GST</td>
-                        <td className="border border-border p-3 sm:p-4 lg:p-6 text-lg sm:text-xl">128 USD</td>
+                        <td className="border border-border p-3 sm:p-4 lg:p-6 text-lg sm:text-xl whitespace-nowrap">*10000 INR + 18% GST</td>
+                        <td className="border border-border p-3 sm:p-4 lg:p-6 text-lg sm:text-xl whitespace-nowrap">128 USD</td>
                       </tr>
                     </tbody>
                   </table>

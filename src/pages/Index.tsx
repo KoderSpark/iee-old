@@ -5,58 +5,73 @@ import { Button } from "@/components/ui/button";
 import heroImage from "@/assets/homepage_image.jpg";
 import clgLogo from "@/assets/clg_logo.jpeg";
 import eeeLogo from "@/assets/eee_logo.jpg";
+import { useEffect, useState } from "react";
+import campus1 from "@/assets/hero/campus-1.jpg";
+import campus2 from "@/assets/hero/campus-2.jpg";
+import campus3 from "@/assets/hero/campus-3.jpg";
+import campus4 from "@/assets/hero/campus-4.jpg";
+import campus5 from "@/assets/hero/campus-5.jpg";
+import campus6 from "@/assets/hero/campus-6.jpg";
+
+const heroImages = [campus1, campus2, campus3, campus4, campus5, campus6];
+const SLIDE_INTERVAL_MS = 6000;
 
 const Index = () => {
+  const [activeSlide, setActiveSlide] = useState(0);
+
+  useEffect(() => {
+    const timer = window.setTimeout(
+      () => setActiveSlide((i) => (i + 1) % heroImages.length),
+      SLIDE_INTERVAL_MS,
+    );
+    return () => window.clearTimeout(timer);
+  }, [activeSlide]);
+
   return (
     <div className="min-h-screen flex flex-col bg-background">
       <Navbar />
 
       <main className="flex-1">
         {/* Hero Section */}
-        <section className="relative bg-gradient-to-br from-primary via-primary to-primary/90 text-primary-foreground pt-4 pb-6 sm:pt-6 sm:pb-10 lg:pt-8 lg:pb-12 px-4 sm:px-6 lg:px-8 overflow-hidden flex flex-col justify-center">
-          {/* Animated Background Elements */}
-          <div className="absolute inset-0 overflow-hidden">
-            <div className="absolute -top-10 -left-10 w-40 h-40 bg-white/5 rounded-full animate-pulse"></div>
-            <div
-              className="absolute top-1/4 right-10 w-20 h-20 bg-white/10 rounded-full animate-bounce"
-              style={{ animationDelay: "1s" }}
-            ></div>
-            <div
-              className="absolute bottom-10 left-1/4 w-32 h-32 bg-white/5 rounded-full animate-pulse"
-              style={{ animationDelay: "2s" }}
-            ></div>
-            <div
-              className="absolute top-1/2 right-1/4 w-16 h-16 bg-white/10 rounded-full animate-bounce"
-              style={{ animationDelay: "3s" }}
-            ></div>
+        <section className="relative isolate text-white min-h-[560px] sm:min-h-[620px] lg:min-h-[680px] px-4 sm:px-6 lg:px-8 py-14 sm:py-16 overflow-hidden flex flex-col justify-center">
+          {/* Campus photo slideshow */}
+          <div className="absolute inset-0 -z-10" aria-hidden="true">
+            {heroImages.map((src, i) => (
+              <img
+                key={src}
+                src={src}
+                alt=""
+                loading={i === 0 ? "eager" : "lazy"}
+                decoding="async"
+                className={`absolute inset-0 h-full w-full object-cover transition-opacity duration-[1500ms] ease-in-out animate-ken-burns motion-reduce:animate-none ${
+                  i === activeSlide ? "opacity-100" : "opacity-0"
+                }`}
+                style={{ animationDelay: `${-i * 4}s` }}
+              />
+            ))}
+            {/* Overlays for text legibility */}
+            <div className="absolute inset-0 bg-gradient-to-b from-[hsl(220_85%_10%/0.72)] via-[hsl(220_85%_18%/0.55)] to-[hsl(220_85%_8%/0.85)]" />
+            <div className="absolute inset-0 bg-[radial-gradient(ellipse_at_center,transparent_0%,rgba(0,0,0,0.35)_100%)]" />
           </div>
 
-          <div className="max-w-5xl mx-auto flex flex-col items-center justify-center text-center relative z-10 animate-fade-in pt-0 pb-4">
-            <h1 className="text-2xl sm:text-3xl md:text-4xl lg:text-5xl font-bold mb-2 sm:mb-3 leading-snug animate-scale-in">
-              <span className="inline-block hover:scale-105 transition-transform duration-300">
-                International Conference on
-              </span>
-              <span className="block pb-1 sm:pb-2 bg-gradient-to-r from-white via-blue-100 to-white bg-clip-text text-transparent animate-gradient-x">
-                Computational and Emerging Technologies
-              </span>
+          <div className="max-w-5xl mx-auto flex flex-col items-center justify-center text-center animate-fade-in [text-shadow:0_2px_12px_rgba(0,0,0,0.45)]">
+            <p className="text-sm sm:text-base font-semibold uppercase tracking-[0.2em] text-white/85 mb-3">
+              International Conference on
+            </p>
+            <h1 className="text-3xl sm:text-4xl md:text-5xl lg:text-6xl font-bold leading-tight mb-4 sm:mb-5">
+              <span className="block">Computational and Emerging Technologies</span>
               <span className="block">for Sustainable Energy</span>
-              <span className="block text-xl sm:text-2xl md:text-3xl lg:text-4xl mt-2 bg-gradient-to-r from-yellow-200 via-white to-yellow-200 bg-clip-text text-transparent animate-pulse">
+              <span className="block mt-3 text-2xl sm:text-3xl md:text-4xl text-amber-300">
                 (ICCETSE 2027)
               </span>
             </h1>
-            <p
-              className="text-lg sm:text-xl font-medium mb-2 sm:mb-3 animate-slide-up"
-              style={{ animationDelay: "0.5s" }}
-            >
-              February 12th & 13th 2027 (Hybrid Mode)
+            <p className="inline-flex items-center rounded-full border border-white/30 bg-white/10 backdrop-blur-sm px-5 py-2 text-base sm:text-lg font-semibold mb-6 sm:mb-7 [text-shadow:none]">
+              February 12th &amp; 13th 2027 (Hybrid Mode)
             </p>
-            <div
-              className="text-base sm:text-lg font-bold mb-4 sm:mb-5 opacity-90 animate-slide-up max-w-4xl flex flex-col items-center gap-0.5 sm:gap-1"
-              style={{ animationDelay: "0.7s" }}
-            >
-              <span className="mb-1">Organized by</span>
-              <span className="text-center">Department of Electrical & Electronics Engineering, Annamacharya University,</span>
-              <span className="text-center">Rajampet, Andhra Pradesh, India</span>
+            <div className="text-base sm:text-lg max-w-4xl flex flex-col items-center gap-1 mb-7 sm:mb-8">
+              <span className="text-sm uppercase tracking-widest text-white/75">Organized by</span>
+              <span className="font-semibold text-white">Department of Electrical &amp; Electronics Engineering, Annamacharya University,</span>
+              <span className="font-semibold text-white">Rajampet, Andhra Pradesh, India</span>
             </div>
             <div
               className="animate-slide-up flex justify-center w-full"
@@ -65,13 +80,34 @@ const Index = () => {
               <Button
                 variant="secondary"
                 size="lg"
-                className="bg-white text-primary hover:bg-white/90 hover:scale-105 hover:shadow-xl transition-all duration-300 w-full sm:w-auto group text-base sm:text-lg font-bold px-6 py-5"
+                onClick={() => window.open("https://cmt3.research.microsoft.com/", "_blank", "noopener,noreferrer")}
+                className="bg-white text-primary hover:bg-white/90 hover:-translate-y-0.5 shadow-lg shadow-black/30 hover:shadow-xl transition-all duration-300 w-full sm:w-auto text-base sm:text-lg font-bold px-8 py-6 rounded-full [text-shadow:none]"
               >
-                <span className="group-hover:animate-pulse">
+                <span>
                   Submit (Microsoft CMT)
                 </span>
               </Button>
             </div>
+          </div>
+
+          {/* Slide indicators */}
+          <div className="absolute bottom-2 left-1/2 -translate-x-1/2 flex">
+            {heroImages.map((_, i) => (
+              <button
+                key={i}
+                type="button"
+                onClick={() => setActiveSlide(i)}
+                aria-label={`Show campus photo ${i + 1}`}
+                aria-current={i === activeSlide}
+                className="group flex items-center justify-center"
+              >
+                <span
+                  className={`block h-2 rounded-full transition-all duration-300 ${
+                    i === activeSlide ? "w-7 bg-white" : "w-2 bg-white/50 group-hover:bg-white/80"
+                  }`}
+                />
+              </button>
+            ))}
           </div>
         </section>
 
