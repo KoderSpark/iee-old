@@ -46,8 +46,6 @@ const OrganisingCommittee = () => {
                     <p>Dr. S. M.V. Narayana, Dean, School of Engineering, AU, Rajampet</p>
                     <p>Dr. P. Balachennaiah, Associate Dean, Annamacharya University, Rajampet</p>
                     <p>Dr. Bhuvan Unhelkar, Professor, University of South Florida, USA</p>
-                    <p>Dr. Ton Duc Do, Professor, Nazarbayev University, Astana, Kazakhstan</p>
-                    <p>Dr. B.K Panigrahi, Professor, IIT Delhi</p>
                     <p>Dr. Nalin Behari Dev Choudhury</p>
                   </div>
                 </div>
