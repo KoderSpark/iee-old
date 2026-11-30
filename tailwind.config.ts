@@ -13,6 +13,10 @@ export default {
       },
     },
     extend: {
+      screens: {
+        // Short viewports (laptops, small phones) — used to tighten the home hero
+        short: { raw: "(max-height: 700px)" },
+      },
       colors: {
         border: "hsl(var(--border))",
         input: "hsl(var(--input))",

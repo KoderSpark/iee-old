@@ -33,7 +33,8 @@ const Index = () => {
 
       <main className="flex-1">
         {/* Hero Section */}
-        <section className="relative isolate text-white min-h-[560px] sm:min-h-[620px] lg:min-h-[680px] px-4 sm:px-6 lg:px-8 py-14 sm:py-16 overflow-hidden flex flex-col justify-center">
+        {/* Fills exactly one screen below the sticky navbar (65px mobile / 81px md+) */}
+        <section className="relative isolate text-white min-h-[calc(100svh-65px)] md:min-h-[calc(100svh-81px)] px-4 sm:px-6 lg:px-8 py-8 short:py-5 overflow-hidden flex flex-col justify-center">
           {/* Campus photo slideshow */}
           <div className="absolute inset-0 -z-10" aria-hidden="true">
             {heroImages.map((src, i) => (
@@ -51,27 +52,40 @@ const Index = () => {
             ))}
             {/* Overlays for text legibility */}
             <div className="absolute inset-0 bg-gradient-to-b from-[hsl(220_85%_10%/0.72)] via-[hsl(220_85%_18%/0.55)] to-[hsl(220_85%_8%/0.85)]" />
-            <div className="absolute inset-0 bg-[radial-gradient(ellipse_at_center,transparent_0%,rgba(0,0,0,0.35)_100%)]" />
+            <div className="absolute inset-0 bg-[radial-gradient(ellipse_at_center,rgba(2,6,23,0.55)_0%,rgba(2,6,23,0.25)_55%,rgba(0,0,0,0.35)_100%)]" />
           </div>
 
-          <div className="max-w-5xl mx-auto flex flex-col items-center justify-center text-center animate-fade-in [text-shadow:0_2px_12px_rgba(0,0,0,0.45)]">
-            <p className="text-sm sm:text-base font-semibold uppercase tracking-[0.2em] text-white/85 mb-3">
+          <div className="w-full max-w-6xl mx-auto flex flex-col items-center justify-center text-center animate-fade-in [text-shadow:0_2px_10px_rgba(0,0,0,0.6)]">
+            <p className="text-xs sm:text-base font-bold uppercase tracking-[0.25em] text-amber-300 mb-2 sm:mb-3 short:mb-1.5">
               International Conference on
             </p>
-            <h1 className="text-3xl sm:text-4xl md:text-5xl lg:text-6xl font-bold leading-tight mb-4 sm:mb-5">
-              <span className="block">Computational and Emerging Technologies</span>
-              <span className="block">for Sustainable Energy</span>
-              <span className="block mt-3 text-2xl sm:text-3xl md:text-4xl text-amber-300">
+            <h1 className="text-[1.7rem] sm:text-4xl md:text-[2.75rem] lg:text-5xl xl:text-[3.25rem] short:md:text-[2.4rem] font-extrabold leading-tight short:leading-snug mb-3 sm:mb-5 short:mb-2.5 [text-shadow:none] [filter:drop-shadow(0_2px_8px_rgba(0,0,0,0.7))]">
+              <span className="block pb-1 bg-gradient-to-r from-sky-300 via-cyan-200 to-sky-300 bg-clip-text text-transparent">
+                Computational and Emerging
+              </span>
+              <span className="block pb-1 bg-gradient-to-r from-sky-300 via-cyan-200 to-sky-300 bg-clip-text text-transparent">
+                Technologies
+              </span>
+              <span className="block pb-1 text-white">
+                for{" "}
+                <span className="bg-gradient-to-r from-emerald-300 via-lime-200 to-emerald-300 bg-clip-text text-transparent">
+                  Sustainable Energy
+                </span>
+              </span>
+              <span className="block mt-1 sm:mt-2 text-2xl sm:text-3xl md:text-4xl bg-gradient-to-r from-amber-300 via-orange-400 to-amber-300 bg-clip-text text-transparent">
                 (ICCETSE 2027)
               </span>
             </h1>
-            <p className="inline-flex items-center rounded-full border border-white/30 bg-white/10 backdrop-blur-sm px-5 py-2 text-base sm:text-lg font-semibold mb-6 sm:mb-7 [text-shadow:none]">
+            <p className="inline-flex items-center rounded-full bg-amber-400 text-slate-900 [text-shadow:none] shadow-lg shadow-amber-500/30 px-4 sm:px-6 py-1.5 sm:py-2 text-sm sm:text-lg font-bold mb-5 sm:mb-7 short:mb-3">
               February 12th &amp; 13th 2027 (Hybrid Mode)
             </p>
-            <div className="text-base sm:text-lg max-w-4xl flex flex-col items-center gap-1 mb-7 sm:mb-8">
-              <span className="text-sm uppercase tracking-widest text-white/75">Organized by</span>
-              <span className="font-semibold text-white">Department of Electrical &amp; Electronics Engineering, Annamacharya University,</span>
-              <span className="font-semibold text-white">Rajampet, Andhra Pradesh, India</span>
+            <div className="text-sm sm:text-lg max-w-4xl flex flex-col items-center gap-0.5 sm:gap-1 mb-6 sm:mb-8 short:mb-4 [text-shadow:0_1px_4px_rgba(0,0,0,0.5)]">
+              <span className="text-xs sm:text-sm font-bold uppercase tracking-[0.25em] text-sky-300">Organized by</span>
+              <span className="font-semibold text-white">
+                Department of Electrical &amp; Electronics Engineering,{" "}
+                <span className="text-amber-200">Annamacharya University,</span>
+              </span>
+              <span className="font-medium text-slate-200">Rajampet, Andhra Pradesh, India</span>
             </div>
             <div
               className="animate-slide-up flex justify-center w-full"
@@ -81,33 +95,13 @@ const Index = () => {
                 variant="secondary"
                 size="lg"
                 onClick={() => window.open("https://cmt3.research.microsoft.com/", "_blank", "noopener,noreferrer")}
-                className="bg-white text-primary hover:bg-white/90 hover:-translate-y-0.5 shadow-lg shadow-black/30 hover:shadow-xl transition-all duration-300 w-full sm:w-auto text-base sm:text-lg font-bold px-8 py-6 rounded-full [text-shadow:none]"
+                className="bg-white text-primary hover:bg-white/90 hover:-translate-y-0.5 shadow-lg shadow-black/30 hover:shadow-xl transition-all duration-300 w-full sm:w-auto text-base sm:text-lg font-bold px-8 py-5 sm:py-6 short:py-4 rounded-full [text-shadow:none]"
               >
                 <span>
                   Submit (Microsoft CMT)
                 </span>
               </Button>
             </div>
-          </div>
-
-          {/* Slide indicators */}
-          <div className="absolute bottom-2 left-1/2 -translate-x-1/2 flex">
-            {heroImages.map((_, i) => (
-              <button
-                key={i}
-                type="button"
-                onClick={() => setActiveSlide(i)}
-                aria-label={`Show campus photo ${i + 1}`}
-                aria-current={i === activeSlide}
-                className="group flex items-center justify-center"
-              >
-                <span
-                  className={`block h-2 rounded-full transition-all duration-300 ${
-                    i === activeSlide ? "w-7 bg-white" : "w-2 bg-white/50 group-hover:bg-white/80"
-                  }`}
-                />
-              </button>
-            ))}
           </div>
         </section>
 
