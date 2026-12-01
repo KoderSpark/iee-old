@@ -94,7 +94,7 @@ const Index = () => {
               <Button
                 variant="secondary"
                 size="lg"
-                onClick={() => window.open("https://cmt3.research.microsoft.com/", "_blank", "noopener,noreferrer")}
+                onClick={() => window.open("https://cmt3.research.microsoft.com/ICCETSE2027", "_blank", "noopener,noreferrer")}
                 className="bg-white text-primary hover:bg-white/90 hover:-translate-y-0.5 shadow-lg shadow-black/30 hover:shadow-xl transition-all duration-300 w-full sm:w-auto text-base sm:text-lg font-bold px-8 py-5 sm:py-6 short:py-4 rounded-full [text-shadow:none]"
               >
                 <span>

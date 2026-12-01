@@ -126,7 +126,7 @@ const Submission = () => {
                     <Button
                       size="lg"
                       className="w-full justify-between group bg-primary hover:bg-primary/90 text-base sm:text-lg h-14"
-                      onClick={() => window.open("https://cmt3.research.microsoft.com/", "_blank")}
+                      onClick={() => window.open("https://cmt3.research.microsoft.com/ICCETSE2027", "_blank", "noopener,noreferrer")}
                     >
                       Submission Link: Microsoft CMT
                       <ExternalLink className="w-4 h-4 group-hover:translate-x-1 transition-transform" />
