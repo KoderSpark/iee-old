@@ -13,11 +13,11 @@ const Footer = () => {
             </div>
             <div className="p-4 sm:p-5 flex flex-col items-center justify-center bg-[#eef2f5] border border-slate-300 rounded-lg hover:scale-105 transition-transform duration-300 shadow-sm w-full overflow-hidden">
               <p className="text-black font-medium text-base sm:text-lg mb-2 text-center">Author Notification:</p>
-              <p className="text-[#0f2d5e] font-bold text-lg sm:text-xl tracking-tight text-center whitespace-nowrap">10th March 2027</p>
+              <p className="text-[#0f2d5e] font-bold text-lg sm:text-xl tracking-tight text-center whitespace-nowrap">14th March 2027</p>
             </div>
             <div className="p-4 sm:p-5 flex flex-col items-center justify-center bg-[#eef2f5] border border-slate-300 rounded-lg hover:scale-105 transition-transform duration-300 shadow-sm w-full overflow-hidden">
               <p className="text-black font-medium text-base sm:text-lg mb-2 text-center">Camera ready paper:</p>
-              <p className="text-[#0f2d5e] font-bold text-lg sm:text-xl tracking-tight text-center whitespace-nowrap">22nd March 2027</p>
+              <p className="text-[#0f2d5e] font-bold text-lg sm:text-xl tracking-tight text-center whitespace-nowrap">21st March 2027</p>
             </div>
             <div className="p-4 sm:p-5 flex flex-col items-center justify-center bg-[#eef2f5] border border-slate-300 rounded-lg hover:scale-105 transition-transform duration-300 shadow-sm w-full overflow-hidden">
               <p className="text-black font-medium text-base sm:text-lg mb-2 text-center">Conference Date:</p>
