@@ -8,20 +8,20 @@ const Footer = () => {
           <h3 className="text-3xl sm:text-4xl lg:text-5xl font-bold mb-6 sm:mb-8 text-primary">Important Dates</h3>
           <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-3 sm:gap-4 max-w-7xl mx-auto">
             <div className="p-4 sm:p-5 flex flex-col items-center justify-center bg-[#eef2f5] border border-slate-300 rounded-lg hover:scale-105 transition-transform duration-300 shadow-sm w-full overflow-hidden">
-              <p className="text-black font-medium text-base sm:text-lg mb-2 text-center">Last date of submission</p>
-              <p className="text-[#0f2d5e] font-bold text-lg sm:text-xl tracking-tight text-center whitespace-nowrap">10th January 2027</p>
+              <p className="text-black font-medium text-base sm:text-lg mb-2 text-center">Last date for paper submission</p>
+              <p className="text-[#0f2d5e] font-bold text-lg sm:text-xl tracking-tight text-center whitespace-nowrap">28th February 2027</p>
             </div>
             <div className="p-4 sm:p-5 flex flex-col items-center justify-center bg-[#eef2f5] border border-slate-300 rounded-lg hover:scale-105 transition-transform duration-300 shadow-sm w-full overflow-hidden">
               <p className="text-black font-medium text-base sm:text-lg mb-2 text-center">Author Notification:</p>
-              <p className="text-[#0f2d5e] font-bold text-lg sm:text-xl tracking-tight text-center whitespace-nowrap">20th January 2027</p>
+              <p className="text-[#0f2d5e] font-bold text-lg sm:text-xl tracking-tight text-center whitespace-nowrap">10th March 2027</p>
             </div>
             <div className="p-4 sm:p-5 flex flex-col items-center justify-center bg-[#eef2f5] border border-slate-300 rounded-lg hover:scale-105 transition-transform duration-300 shadow-sm w-full overflow-hidden">
               <p className="text-black font-medium text-base sm:text-lg mb-2 text-center">Camera ready paper:</p>
-              <p className="text-[#0f2d5e] font-bold text-lg sm:text-xl tracking-tight text-center whitespace-nowrap">30th January 2027</p>
+              <p className="text-[#0f2d5e] font-bold text-lg sm:text-xl tracking-tight text-center whitespace-nowrap">22nd March 2027</p>
             </div>
             <div className="p-4 sm:p-5 flex flex-col items-center justify-center bg-[#eef2f5] border border-slate-300 rounded-lg hover:scale-105 transition-transform duration-300 shadow-sm w-full overflow-hidden">
               <p className="text-black font-medium text-base sm:text-lg mb-2 text-center">Conference Date:</p>
-              <p className="text-[#0f2d5e] font-bold text-lg sm:text-xl tracking-tight text-center whitespace-nowrap">12th - 13th Feb 2027</p>
+              <p className="text-[#0f2d5e] font-bold text-lg sm:text-xl tracking-tight text-center whitespace-nowrap">9th &amp; 10th April 2027</p>
             </div>
           </div>
         </div>

@@ -66,18 +66,15 @@ const Index = () => {
               <span className="block pb-1 bg-gradient-to-r from-sky-300 via-cyan-200 to-sky-300 bg-clip-text text-transparent">
                 Technologies
               </span>
-              <span className="block pb-1 text-white">
-                for{" "}
-                <span className="bg-gradient-to-r from-emerald-300 via-lime-200 to-emerald-300 bg-clip-text text-transparent">
-                  Sustainable Energy
-                </span>
+              <span className="block pb-1 bg-gradient-to-r from-emerald-300 via-lime-200 to-emerald-300 bg-clip-text text-transparent">
+                for Sustainable Energy
               </span>
               <span className="block mt-1 sm:mt-2 text-[1.6rem] sm:text-4xl lg:text-[2.75rem] short:md:text-4xl bg-gradient-to-r from-amber-300 via-orange-400 to-amber-300 bg-clip-text text-transparent">
                 (ICCETSE 2027)
               </span>
             </h1>
             <p className="inline-flex items-center rounded-full bg-amber-400 text-slate-900 [text-shadow:none] shadow-lg shadow-amber-500/30 px-4 sm:px-6 py-1.5 sm:py-2 text-sm sm:text-lg font-bold mb-5 sm:mb-7 short:mb-3">
-              February 12th &amp; 13th 2027 (Hybrid Mode)
+              April 9th &amp; 10th 2027 (Hybrid Mode)
             </p>
             <div className="text-sm sm:text-lg max-w-4xl flex flex-col items-center gap-0.5 sm:gap-1 mb-6 sm:mb-8 short:mb-4 [text-shadow:0_1px_4px_rgba(0,0,0,0.5)]">
               <span className="text-xs sm:text-sm font-bold uppercase tracking-[0.25em] text-sky-300">Organized by</span>

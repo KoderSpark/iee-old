@@ -12,7 +12,7 @@ const PageBanner = ({ title }: PageBannerProps) => {
               <span className="block">International Conference on Computational and Emerging Technologies</span>
               <span className="block">for Sustainable Energy</span>
               <span className="block text-xl sm:text-2xl lg:text-2xl xl:text-[28px] font-semibold mt-2">(ICCETSE 2027)</span>
-              <span className="block text-lg sm:text-xl lg:text-xl xl:text-[22px] font-semibold mt-3">February 12th & 13th 2027 (Hybrid Mode)</span>
+              <span className="block text-lg sm:text-xl lg:text-xl xl:text-[22px] font-semibold mt-3">April 9th &amp; 10th 2027 (Hybrid Mode)</span>
               <span className="block text-base sm:text-lg lg:text-lg xl:text-[19px] font-normal mt-3 opacity-90">
                 Organized by
               </span>

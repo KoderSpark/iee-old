@@ -32,10 +32,16 @@ const OrganisingCommittee = () => {
               </div>
 
               <div className="text-center">
-                <h2 className="text-2xl sm:text-3xl font-bold text-primary mb-4">Patron(s)</h2>
+                <h2 className="text-2xl sm:text-3xl font-bold text-primary mb-4">Patron</h2>
                 <div className="space-y-2 text-lg sm:text-xl">
                   <p>Dr. E. Sai Baba Reddy, Vice-Chancellor, Annamacharya University, Rajampet</p>
-                  <p>Dr. N. Mallikarjuna Rao, Registrar, Annamacharya University, Rajampet</p>
+                </div>
+              </div>
+
+              <div className="text-center">
+                <h2 className="text-2xl sm:text-3xl font-bold text-primary mb-4">Co-Patron</h2>
+                <div className="space-y-2 text-lg sm:text-xl">
+                  <p>Dr. N. Mallikharjuna Rao, Registrar, Annamacharya University, Rajampet</p>
                 </div>
               </div>
 
@@ -44,8 +50,9 @@ const OrganisingCommittee = () => {
                   <h2 className="text-2xl sm:text-3xl font-bold text-primary mb-4">General Chair(s)</h2>
                   <div className="space-y-3 text-lg sm:text-xl">
                     <p>Dr. S. M.V. Narayana, Dean, School of Engineering, AU, Rajampet</p>
-                    <p>Dr. P. Balachennaiah, Associate Dean, Annamacharya University, Rajampet</p>
                     <p>Dr. Bhuvan Unhelkar, Professor, University of South Florida, USA</p>
+                    <p>Dr. Murali Mohan Bosukonda, Professor, IIT Kharagpur</p>
+                    <p>Dr. P. Balachennaiah, Associate Dean, Annamacharya University, Rajampet</p>
                     <p>Dr. Nalin Behari Dev Choudhury</p>
                   </div>
                 </div>
@@ -54,6 +61,7 @@ const OrganisingCommittee = () => {
                   <h2 className="text-2xl sm:text-3xl font-bold text-primary mb-4">Program Chair(s)</h2>
                   <div className="space-y-3 text-lg sm:text-xl">
                     <p>Dr. M. Padma Lalitha, Professor, EEE, Annamacharya University, Rajampet</p>
+                    <p>Dr. S. Sarada, HOD, EEE, AU, Rajampet</p>
                     <p>Dr. P. Gopi, Annamacharya University, Rajampet</p>
                     <p>Dr. K. Vijaya Bhaskar , Annamacharya University, Rajampet</p>
                     <p>Dr. S. Albert Alexander, Professor, EEE, VIT, Vellore</p>
@@ -67,7 +75,6 @@ const OrganisingCommittee = () => {
                   <h2 className="text-2xl sm:text-3xl font-bold text-primary mb-4">Organizing Convenor(s)</h2>
                   <div className="space-y-3 text-lg sm:text-xl">
                     <p>Dr. O. Hemakesavulu, Professor, EEE, Annamacharya University, Rajampet</p>
-                    <p>Dr. S. Venkateswarlu Reddy, AU, Rajampet</p>
                   </div>
                 </div>
 
@@ -126,7 +133,6 @@ const OrganisingCommittee = () => {
                   <p className="break-inside-avoid">Dr. R. Gnanadass, PTU, Puducherry</p>
                   <p className="break-inside-avoid">Dr. V. Sandeep, NIT AP</p>
                   <p className="break-inside-avoid">Dr. R.Siddharth, IIIT Dharwad</p>
-                  <p className="break-inside-avoid">Dr. S.Sarada, AU, Rajampet</p>
                   <p className="break-inside-avoid">Mr. L. Baya Reddy</p>
                   <p className="break-inside-avoid">Mr. N. Sreeramula Reddy</p>
                 </div>
@@ -135,6 +141,7 @@ const OrganisingCommittee = () => {
               <div className="pt-8">
                 <h2 className="text-3xl sm:text-4xl font-bold text-primary text-center mb-8">Publication Committee</h2>
                 <div className="columns-1 md:columns-2 gap-8 text-lg sm:text-xl space-y-3 text-left">
+                  <p className="break-inside-avoid">Dr. S. Venkateswarlu Reddy, AU, Rajampet</p>
                   <p className="break-inside-avoid">Dr. G.Vijayakumar, University of Hertfordshire, UK</p>
                   <p className="break-inside-avoid">Dr. N. Chinna Alluraiah, AU, Rajampet</p>
                   <p className="break-inside-avoid">Dr. S. Ravi Prakash Reddy, IIT, Mumbai</p>
