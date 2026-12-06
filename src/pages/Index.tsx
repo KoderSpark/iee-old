@@ -78,9 +78,8 @@ const Index = () => {
             </p>
             <div className="text-sm sm:text-lg max-w-4xl flex flex-col items-center gap-0.5 sm:gap-1 mb-6 sm:mb-8 short:mb-4 [text-shadow:0_1px_4px_rgba(0,0,0,0.5)]">
               <span className="text-xs sm:text-sm font-bold uppercase tracking-[0.25em] text-sky-300">Organized by</span>
-              <span className="font-semibold text-white">
-                Department of Electrical &amp; Electronics Engineering,{" "}
-                <span className="text-amber-200">Annamacharya University,</span>
+              <span className="font-semibold text-amber-200">
+                Department of Electrical &amp; Electronics Engineering, Annamacharya University,
               </span>
               <span className="font-medium text-slate-200">Rajampet, Andhra Pradesh, India</span>
             </div>
