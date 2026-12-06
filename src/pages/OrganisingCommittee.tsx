@@ -60,8 +60,8 @@ const OrganisingCommittee = () => {
                 <div>
                   <h2 className="text-2xl sm:text-3xl font-bold text-primary mb-4">Program Chair(s)</h2>
                   <div className="space-y-3 text-lg sm:text-xl">
-                    <p>Dr. M. Padma Lalitha, Professor, EEE, Annamacharya University, Rajampet</p>
                     <p>Dr. S. Sarada, HOD, EEE, AU, Rajampet</p>
+                    <p>Dr. M. Padma Lalitha, Professor, EEE, Annamacharya University, Rajampet</p>
                     <p>Dr. P. Gopi, Annamacharya University, Rajampet</p>
                     <p>Dr. K. Vijaya Bhaskar , Annamacharya University, Rajampet</p>
                     <p>Dr. S. Albert Alexander, Professor, EEE, VIT, Vellore</p>
@@ -71,16 +71,10 @@ const OrganisingCommittee = () => {
                   </div>
                 </div>
 
-                <div>
+                <div className="md:col-span-2 text-center">
                   <h2 className="text-2xl sm:text-3xl font-bold text-primary mb-4">Organizing Convenor(s)</h2>
                   <div className="space-y-3 text-lg sm:text-xl">
                     <p>Dr. O. Hemakesavulu, Professor, EEE, Annamacharya University, Rajampet</p>
-                  </div>
-                </div>
-
-                <div>
-                  <h2 className="text-2xl sm:text-3xl font-bold text-primary mb-4">Conference Secretary</h2>
-                  <div className="space-y-3 text-lg sm:text-xl">
                     <p>Dr. S. Muqthiar Ali, Asst. Professor, EEE, Annamacharya University, Rajampet</p>
                   </div>
                 </div>
