@@ -3,6 +3,138 @@ import Footer from "@/components/Footer";
 import ContentBox from "@/components/ContentBox";
 import PageBanner from "@/components/PageBanner";
 
+// Committee members are listed in display order.
+const chiefPatrons = [
+  "Dr. C. Gangi Reddy, Chancellor, Annamacharya University, Rajampet",
+  "Sri. C. Abhishek Reddy, Pro-chancellor, Annamacharya University, Rajampet",
+];
+
+const patrons = [
+  "Dr. E. Sai Baba Reddy, Vice-Chancellor, Annamacharya University, Rajampet",
+  "Dr. N. Mallikharjuna Rao, Registrar, Annamacharya University, Rajampet",
+];
+
+const generalChairs = [
+  "Dr. S. M.V. Narayana, Dean, School of Engineering, AU, Rajampet",
+  "Dr. P. Balachennaiah, Associate Dean-Academics, AU, Rajampet",
+  "Dr. Bhuvan Unhelkar, Professor, University of South Florida, USA",
+  "Dr. Murali Mohan Bosukonda, Professor, IIT, Kharagpur",
+  "Dr. Nalin Behari Dev Choudhury, Professor, NIT, Silchar",
+];
+
+const programChairs = [
+  "Dr. S. Sarada, HOD, EEE, SoE, AU, Rajampet",
+  "Dr. M. Padma Lalitha, Professor, EEE, SoE, AU, Rajampet",
+  "Dr. P. Bhaskara Prasad, Asst.Professor, EEE, SoE, AU, Rajampet",
+  "Dr. S. Albert Alexander, Professor, EEE, VIT, Vellore",
+  "Dr.K. Vaisakh, Professor, EE, Andhra University, Vizag",
+  "Dr. Sebastian Lehnhoff, Professor, University of Oldenburg, Germany",
+];
+
+const conferenceConvenors = [
+  "Dr. O. Hemakesavulu, Professor, EEE, SoE, AU, Rajampet",
+  "Dr. S. Muqthiar Ali, Asst. Professor, EEE, SoE, AU, Rajampet",
+];
+
+const internationalAdvisory = [
+  "Dr. Apel Mahmud, Professor, Flinders University, Australia",
+  "Dr. Yanxia Sun, Professor, University of Johannesburg, South Africa",
+  "Dr. Meisam Mahdavi, Professor, University of Jaen, Spain",
+  "Dr. Cristina Efremov, Associate Professor, Technical University of Moldova, Moldova.",
+  "Dr. Sanjeevikumar Padmanaban, Professor, University of South-Eastern Norway, Norway",
+  "Dr. Geno Peter, Professor, University of Technology Sarawak, Malaysia",
+  "Dr. Atif Iqbal, Professor, Qatar University.",
+  "Dr. Kassian T.T. Amesho, University of Namibia, Namibia.",
+  "Dr. Akhtar kalam, Professor, Victoria University, Australia.",
+  "Dr. Amjad Anvari-Moghaddam, Aalborg University, Denmark",
+];
+
+const nationalAdvisory = [
+  "Dr. C. C. Reddy, Professor, IIT Ropar",
+  "Dr. Chandrashekhar N. Bhende, Professor, IIT Bhubaneswar",
+  "Dr. Abdul Gafoor Shaik, Professor, IIT Jodhpur",
+  "Dr. K. Srinivas Reddy, Professor, IIT Madras",
+  "Dr. S.T.G. Raghukanth, Professor, IIT Madras",
+  "Dr. D. Thukaram, Rtd, Professor, IISc Bangalore",
+  "Dr. K. R. Murali Mohan, Rtd, Scientist-G, DST",
+  "Dr. N.V Srikanth Professor, NIT Warangal",
+  "Dr. M. Suryakalavathi, Professor, JNTUH",
+  "Dr. P. Sujatha, Professor, JNTUA",
+  "Dr. C. Shoba Bindu, Professor, JNTUA",
+  "Dr. V.C. Usha Reddy, Associate Professor, SVU",
+];
+
+const technicalProgram = [
+  "Dr. Pasala Gopi, Associate Professor, EEE, SoE, AU, Rajampet",
+  "Dr. K. Vijaya Bhaskar, Asst.Professor, EEE, SoE, AU, Rajampet",
+  "Dr. Andriy Lotnyk, Leibniz Institute of Surface Engineering, Germany",
+  "Dr. Karthikeyan.T, University of Technology & Applied Sciences, Muscat.",
+  "Dr. Mahajan Sagar Bhaskar, Prince Sultan University, Saudi Arabia",
+  "Mr. Subhas Chandra Bose, Technical Lead, Meta, USA",
+  "Mr. Shree Ramalingam.B, ASM America Inc., USA",
+  "Dr. R. Gnanadass, Professor, PTU, Puducherry",
+  "Dr. V. Sandeep, Asst.Professor, NIT, Andhra Pradesh",
+  "Dr.P.Saravana Prakash, Asst.Professor, NIT, Puducherry",
+  "Mr. L. Baya Reddy, Asst.Professor, EEE, SoE, AU, Rajampet",
+  "Mr. N. Sreeramula Reddy, EEE, SoE, AU, Rajampet",
+];
+
+const publication = [
+  "Dr. S. Venkateswarlu Reddy, Asst.Professor, EEE, SoE, AU, Rajampet",
+  "Dr.C.Ganesh, Asst.Professor, EEE, SoE, AU, Rajampet",
+  "Dr.K.Dhanunjaya Babu, Asst.Professor, EEE, SoE, AU, Rajampet",
+  "Dr.J.Sreeranganayakulu, Asst.Professor, EEE, SoE, AU, Rajampet",
+  "Dr. G.Vijayakumar, University of Hertfordshire, UK",
+  "Dr. N. Chinna Alluraiah, Asst.Professor, EEE, SoE, AU, Rajampet",
+  "Dr. S. Ravi Prakash Reddy, Asst.Professor, IIT, Mumbai",
+  "Dr.Hemachander Allamsetty, Asst.Professor, NIT, Puducherry",
+  "Dr. S. Jeevananthan, Professor, PTU, Puducherry",
+];
+
+const finance = [
+  "Dr.K.Harinath Reddy, Asst.Professor, EEE, SoE, AU, Rajampet",
+  "Dr.P.Suresh Babu, Asst.Professor, EEE, SoE, AU, Rajampet",
+  "Mrs.M.Swathi, Asst.Professor, EEE, SoE, AU, Rajampet",
+];
+
+/** Centred section with a heading and one name per line. */
+const CentredGroup = ({ title, members }: { title: string; members: string[] }) => (
+  <div className="text-center">
+    <h2 className="text-2xl sm:text-3xl font-bold text-primary mb-4">{title}</h2>
+    <div className="space-y-2 text-lg sm:text-xl">
+      {members.map((m) => (
+        <p key={m}>{m}</p>
+      ))}
+    </div>
+  </div>
+);
+
+/** Left-aligned column used side by side for the chairs. */
+const ColumnGroup = ({ title, members }: { title: string; members: string[] }) => (
+  <div>
+    <h2 className="text-2xl sm:text-3xl font-bold text-primary mb-4">{title}</h2>
+    <div className="space-y-3 text-lg sm:text-xl">
+      {members.map((m) => (
+        <p key={m}>{m}</p>
+      ))}
+    </div>
+  </div>
+);
+
+/** Large committee laid out in two balanced columns on wider screens. */
+const CommitteeList = ({ title, members }: { title: string; members: string[] }) => (
+  <div className="pt-8">
+    <h2 className="text-3xl sm:text-4xl font-bold text-primary text-center mb-8">{title}</h2>
+    <div className="columns-1 md:columns-2 gap-8 text-lg sm:text-xl space-y-3 text-left">
+      {members.map((m) => (
+        <p key={m} className="break-inside-avoid">
+          {m}
+        </p>
+      ))}
+    </div>
+  </div>
+);
+
 const OrganisingCommittee = () => {
   return (
     <div className="min-h-screen flex flex-col bg-background text-lg sm:text-xl leading-relaxed">
@@ -12,141 +144,27 @@ const OrganisingCommittee = () => {
         <PageBanner />
 
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-10 sm:py-14">
-
-
           <ContentBox>
             <div className="space-y-12 sm:space-y-16 p-4 sm:p-8">
-              
               <div className="text-center">
-                <h1 className="text-4xl sm:text-5xl font-bold text-primary">
-                  Organizing Committee
-                </h1>
+                <h1 className="text-4xl sm:text-5xl font-bold text-primary">Organizing Committee</h1>
               </div>
 
-              <div className="text-center">
-                <h2 className="text-2xl sm:text-3xl font-bold text-primary mb-4">Chief Patron(s)</h2>
-                <div className="space-y-2 text-lg sm:text-xl">
-                  <p>Dr. C. Gangi Reddy, Chancellor, Annamacharya University, Rajampet</p>
-                  <p>Sri. C. Abhishek Reddy, Pro-chancellor, Annamacharya University, Rajampet</p>
-                </div>
-              </div>
-
-              <div className="text-center">
-                <h2 className="text-2xl sm:text-3xl font-bold text-primary mb-4">Patron</h2>
-                <div className="space-y-2 text-lg sm:text-xl">
-                  <p>Dr. E. Sai Baba Reddy, Vice-Chancellor, Annamacharya University, Rajampet</p>
-                </div>
-              </div>
-
-              <div className="text-center">
-                <h2 className="text-2xl sm:text-3xl font-bold text-primary mb-4">Co-Patron</h2>
-                <div className="space-y-2 text-lg sm:text-xl">
-                  <p>Dr. N. Mallikharjuna Rao, Registrar, Annamacharya University, Rajampet</p>
-                </div>
-              </div>
+              <CentredGroup title="Chief Patron(s)" members={chiefPatrons} />
+              <CentredGroup title="Patron(s)" members={patrons} />
 
               <div className="grid grid-cols-1 md:grid-cols-2 gap-8 text-left">
-                <div>
-                  <h2 className="text-2xl sm:text-3xl font-bold text-primary mb-4">General Chair(s)</h2>
-                  <div className="space-y-3 text-lg sm:text-xl">
-                    <p>Dr. S. M.V. Narayana, Dean, School of Engineering, AU, Rajampet</p>
-                    <p>Dr. Bhuvan Unhelkar, Professor, University of South Florida, USA</p>
-                    <p>Dr. Murali Mohan Bosukonda, Professor, IIT Kharagpur</p>
-                    <p>Dr. P. Balachennaiah, Associate Dean, Annamacharya University, Rajampet</p>
-                    <p>Dr. Nalin Behari Dev Choudhury</p>
-                  </div>
-                </div>
-
-                <div>
-                  <h2 className="text-2xl sm:text-3xl font-bold text-primary mb-4">Program Chair(s)</h2>
-                  <div className="space-y-3 text-lg sm:text-xl">
-                    <p>Dr. S. Sarada, HOD, EEE, AU, Rajampet</p>
-                    <p>Dr. M. Padma Lalitha, Professor, EEE, Annamacharya University, Rajampet</p>
-                    <p>Dr. P. Gopi, Annamacharya University, Rajampet</p>
-                    <p>Dr. K. Vijaya Bhaskar , Annamacharya University, Rajampet</p>
-                    <p>Dr. S. Albert Alexander, Professor, EEE, VIT, Vellore</p>
-                    <p>Dr.K. Vaisakh, Professor, Andhra University, Vizag</p>
-                    <p>Dr. Sebastian Lehnhoff</p>
-                    <p>Kenneth E. Okedu</p>
-                  </div>
-                </div>
-
-                <div className="md:col-span-2 text-center">
-                  <h2 className="text-2xl sm:text-3xl font-bold text-primary mb-4">Organizing Convenor(s)</h2>
-                  <div className="space-y-3 text-lg sm:text-xl">
-                    <p>Dr. O. Hemakesavulu, Professor, EEE, Annamacharya University, Rajampet</p>
-                    <p>Dr. S. Muqthiar Ali, Asst. Professor, EEE, Annamacharya University, Rajampet</p>
-                  </div>
-                </div>
+                <ColumnGroup title="General Chair(s)" members={generalChairs} />
+                <ColumnGroup title="Program Chair(s)" members={programChairs} />
               </div>
 
-              <div className="pt-8">
-                <h2 className="text-3xl sm:text-4xl font-bold text-primary text-center mb-8">International Advisory Committee</h2>
-                <div className="columns-1 md:columns-2 gap-8 text-lg sm:text-xl space-y-3 text-left">
-                  <p className="break-inside-avoid">Dr. Apel Mahmud, Professor, Flinders University, Australia</p>
-                  <p className="break-inside-avoid">Dr. Yanxia Sun, Professor, University of Johannesburg, South Africa</p>
-                  <p className="break-inside-avoid">Dr. Meisam Mahdavi, Professor, University of Jaen, Spain</p>
-                  <p className="break-inside-avoid">Dr. Cristina Efremov, Associate Professor, Technical University of Moldova, Moldova.</p>
-                  <p className="break-inside-avoid">Dr. Sanjeevikumar Padmanaban, Professor, University of South-Eastern Norway, Norway</p>
-                  <p className="break-inside-avoid">Dr. Geno Peter, Professor, University of Technology Sarawak, Malaysia</p>
-                  <p className="break-inside-avoid">Dr. Atif Iqbal, Professor, Qatar University.</p>
-                  <p className="break-inside-avoid">Dr. Kassian T.T. Amesho, University of Namibia, Namibia.</p>
-                  <p className="break-inside-avoid">Dr. Akhtar kalam, Professor, Victoria university, Australia.</p>
-                  <p className="break-inside-avoid">Dr. Amjad Anvari-Moghaddam, Aalborg University, Denmark</p>
-                </div>
-              </div>
+              <CentredGroup title="Conference Convenor(s)" members={conferenceConvenors} />
 
-              <div className="pt-8">
-                <h2 className="text-3xl sm:text-4xl font-bold text-primary text-center mb-8">National Advisory Committee</h2>
-                <div className="columns-1 md:columns-2 gap-8 text-lg sm:text-xl space-y-3 text-left">
-                  <p className="break-inside-avoid">Dr. B. Ravi Kumar, Professor, IIT Hyderabad</p>
-                  <p className="break-inside-avoid">Dr. Chandrashekhar N. Bhende, Professor, IIT Bhubaneswar</p>
-                  <p className="break-inside-avoid">Dr. Abdul Gafoor Shaik, Professor, IIT Jodhpur</p>
-                  <p className="break-inside-avoid">Dr.M.Veerachari , Professor, IIT Delhi</p>
-                  <p className="break-inside-avoid">Dr. K. Srinivas Reddy, Professor, IIT Madras</p>
-                  <p className="break-inside-avoid">Dr. S.T.G. Raghukanth, Professor, IIT Madras</p>
-                  <p className="break-inside-avoid">Dr. D. Thukaram, Rtd, Professor, IISc Bangalore</p>
-                  <p className="break-inside-avoid">Dr. K. R. Murali Mohan, Rtd, Scientist-G, DST</p>
-                  <p className="break-inside-avoid">Dr. N.V Srikanth Professor, NIT Warangal</p>
-                  <p className="break-inside-avoid">Dr. M. Suryakalavathi, Professor, JNTUH</p>
-                  <p className="break-inside-avoid">Dr. P. Sujatha, Professor, JNTUA</p>
-                  <p className="break-inside-avoid">Dr. C. Shoba Bindu, Professor, JNTUA</p>
-                  <p className="break-inside-avoid">Dr. V.C. Usha Reddy, Associate Professor, SVU</p>
-                </div>
-              </div>
-              
-              <div className="pt-8">
-                <h2 className="text-3xl sm:text-4xl font-bold text-primary text-center mb-8">Technical Program Committee</h2>
-                <div className="columns-1 md:columns-2 gap-8 text-lg sm:text-xl space-y-3 text-left">
-                  <p className="break-inside-avoid">Dr. Andriy Lotnyk, Leibniz Institute of Surface Engineering, Germany</p>
-                  <p className="break-inside-avoid">Dr. Karthikeyan.T, University of Technology & Applied Sciences, Muscat.</p>
-                  <p className="break-inside-avoid">Dr. Mahajan Sagar Bhaskar, Prince Sultan University, Saudi Arabia</p>
-                  <p className="break-inside-avoid">Mr. Subhas Chandra Bose, Technical Lead, Meta, USA</p>
-                  <p className="break-inside-avoid">Mr. Shree Ramalingam.B, ASM America Inc., USA</p>
-                  <p className="break-inside-avoid">Dr. C. C. Reddy, IIT Ropar</p>
-                  <p className="break-inside-avoid">Dr. R. Gnanadass, PTU, Puducherry</p>
-                  <p className="break-inside-avoid">Dr. V. Sandeep, NIT AP</p>
-                  <p className="break-inside-avoid">Dr. R.Siddharth, IIIT Dharwad</p>
-                  <p className="break-inside-avoid">Mr. L. Baya Reddy</p>
-                  <p className="break-inside-avoid">Mr. N. Sreeramula Reddy</p>
-                </div>
-              </div>
-
-              <div className="pt-8">
-                <h2 className="text-3xl sm:text-4xl font-bold text-primary text-center mb-8">Publication Committee</h2>
-                <div className="columns-1 md:columns-2 gap-8 text-lg sm:text-xl space-y-3 text-left">
-                  <p className="break-inside-avoid">Dr. S. Venkateswarlu Reddy, AU, Rajampet</p>
-                  <p className="break-inside-avoid">Dr. G.Vijayakumar, University of Hertfordshire, UK</p>
-                  <p className="break-inside-avoid">Dr. N. Chinna Alluraiah, AU, Rajampet</p>
-                  <p className="break-inside-avoid">Dr. S. Ravi Prakash Reddy, IIT, Mumbai</p>
-                  <p className="break-inside-avoid">Dr. S. Jeevananthan, PTU, Puducherry</p>
-                  <p className="break-inside-avoid">Dr. M. Venkatesan, NIT, Puducherry</p>
-                  <p className="break-inside-avoid">Dr. Dhanunjaya Babu, AU, Rajampet</p>
-                  <p className="break-inside-avoid">Dr. C. Ganesh, AU, Rajampet</p>
-                  <p className="break-inside-avoid">Dr.J.Sreeranganayakulu , AU, Rajampet</p>
-                </div>
-              </div>
-
+              <CommitteeList title="International Advisory Committee" members={internationalAdvisory} />
+              <CommitteeList title="National Advisory Committee" members={nationalAdvisory} />
+              <CommitteeList title="Technical Program Committee" members={technicalProgram} />
+              <CommitteeList title="Publication Committee" members={publication} />
+              <CommitteeList title="Finance Committee" members={finance} />
             </div>
           </ContentBox>
         </div>

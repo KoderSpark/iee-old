@@ -6,9 +6,11 @@ import { Mail } from "lucide-react";
 
 // Import speaker images
 import speaker3 from "@/assets/speaker3.jpeg";
+import speakerCcReddy from "@/assets/speaker_cc_reddy.jpg";
+import speakerSaadMekhilef from "@/assets/speaker_saad_mekhilef.jpg";
 
 const Speakers = () => {
-  const speakers = [
+  const otherSpeakers = [
     {
       name: "Dr. Nalin Behari Dev Choudhury",
       title: "Professor, Department of Electrical Engineering",
@@ -19,6 +21,29 @@ const Speakers = () => {
       image: speaker3,
     },
   ];
+
+  const ccReddy = {
+      name: "Dr. C. C. Reddy",
+      title: "Professor and Head, Department of Electrical Engineering",
+      affiliation: "Indian Institute of Technology Ropar, India",
+      email: "",
+      talkTitle: "",
+      bio: "Prof. Reddy is a Professor and Head of the Department of Electrical Engineering at IIT Ropar, India. He obtained his M.E. and Ph.D. from the Indian Institute of Science (IISc), Bengaluru. Prior to joining IIT Ropar in 2011, he worked as a Senior R&D Engineer at J-Power Systems Corporation, Japan, contributing to the development of the world's first nanocomposite HVDC power cable.\n\nHis research interests include high-voltage engineering, nanodielectrics, power cables, electrical insulation and power equipment reliability. He is an Associate Editor of IEEE Transactions on Dielectrics and Electrical Insulation and a member of IEC and BIS technical committees. He has guided 14 Ph.D. scholars to their defense, published extensively in reputed journals, authored a book and undertaken several industry-sponsored research projects. He has also held key administrative positions at IIT Ropar, including Dean of Student Affairs and Dean of International Relations and Alumni Affairs.",
+      image: speakerCcReddy,
+  };
+
+  const saadMekhilef = {
+    name: "Prof. Dr. Saad Mekhilef",
+    title: "Professor and Dean, Faculty of Engineering",
+    affiliation: "University of Malaya, Malaysia",
+    email: "",
+    talkTitle: "",
+    bio: "Professor Dr. Saad Mekhilef is a Chartered Engineer (CEng) and Fellow of The Institution of Engineering and Technology (IET), and Fellow of The Institute of Electrical and Electronics Engineers (IEEE). He is an Associate Editor of various top journals such as IEEE Transactions on Power Electronics and the Journal of Power Electronics. He is a Professor at the Department of Electrical, Faculty of Engineering, University of Malaya, since June 1999. He is currently the Dean of the Faculty of Engineering, and the Director of Power Electronics and Renewable Energy Research Laboratory (PEARL). He authored and co-authored for more than 400 publications in academic journals and proceedings including 253 International Scientific Indexing, ISI publications, and five books with more than 34,500 citations and 90 H-index. A total of 116 Philosophy Doctorate (Ph.D.) and Master Degree candidates have successfully graduated under his supervision. He has filed six Intellectual Property (IP) in his expertise. He is frequently invited as honorary keynote lectures at international conferences, congress, meetings, and symposiums.\n\nSaad Mekhilef has been listed by the Thomson Reuters (Clarivate Analytics) as one of the Highly Cited (Hi.Ci) engineering researchers in the world, and included in the “Thomson Reuters’ The World’s Most Influential Scientific Minds: 2018 - 2021”. He is actively involved in industrial consultancy for major corporations in the Power Electronics and Renewable Energy projects. His research interests include Power Conversion Techniques, Control of Power Converters, Maximum Power Point Tracking (MPPT), Renewable Energy, Energy Efficiency, Smart Grid, Microwave and Wireless Technologies.",
+    image: speakerSaadMekhilef,
+  };
+
+  // Display order: 1) Prof. Saad Mekhilef, 2) Dr. C. C. Reddy (IIT Ropar), 3) Dr. Nalin Behari Dev Choudhury
+  const speakers = [saadMekhilef, ccReddy, ...otherSpeakers];
 
   return (
     <div className="min-h-screen flex flex-col bg-background">
@@ -89,9 +114,16 @@ const Speakers = () => {
                       )}
                       
                       {speaker.bio && (
-                        <p className="text-gray-600 text-base sm:text-lg leading-relaxed text-justify">
-                          {speaker.bio}
-                        </p>
+                        <div className="space-y-4">
+                          {speaker.bio.split("\n\n").map((para, i) => (
+                            <p
+                              key={i}
+                              className="text-gray-600 text-base sm:text-lg leading-relaxed text-left sm:text-justify"
+                            >
+                              {para}
+                            </p>
+                          ))}
+                        </div>
                       )}
                     </>
                   )}
